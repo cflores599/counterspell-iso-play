@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0a14" />
+    <title>Counterspell</title>
+    <script type="module" crossorigin src="./assets/index-70s6Gd0z.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D77Qz8xZ.css">
+  </head>
+  <body>
+    <main class="stage">
+      <canvas id="game" class="stage__canvas" aria-label="Counterspell game view"></canvas>
+
+      <div id="loading" class="overlay overlay--loading">
+        <p class="loading__text">Kindling the staff…</p>
+      </div>
+
+      <section id="title" class="overlay overlay--title" hidden>
+        <h1 class="title__name">Counterspell</h1>
+
+        <nav class="menu" aria-label="Game">
+          <button id="btn-start" class="menu__item menu__item--main" type="button">
+            <span id="start-label">Begin</span> <kbd class="key key--wide">Enter</kbd>
+          </button>
+          <button id="btn-new" class="menu__item" type="button" hidden>Begin again</button>
+        </nav>
+
+        <div class="duels">
+          <p id="roster-label" class="duels__label">Duel</p>
+          <div id="roster" class="roster" role="group" aria-labelledby="roster-label"></div>
+        </div>
+        <p class="title__credit">Interface art from Gothic Pixel UI by AbyssOwl</p>
+      </section>
+
+      <section id="pause" class="overlay overlay--pause" hidden>
+        <div class="panel">
+          <h2 class="overlay__heading">Paused</h2>
+
+          <dl class="controls">
+            <div class="controls__item"><dt>Move</dt><dd><kbd class="key">W</kbd><kbd class="key">A</kbd><kbd class="key">S</kbd><kbd class="key">D</kbd></dd></div>
+            <div class="controls__item"><dt>Ward, or hold to shield</dt><dd><kbd class="key">J</kbd></dd></div>
+            <div class="controls__item"><dt>Blink</dt><dd><kbd class="key key--wide">Space</kbd></dd></div>
+            <div class="controls__item"><dt>Sever</dt><dd><kbd class="key">K</kbd></dd></div>
+            <div class="controls__item"><dt>Jump, twice in the air</dt><dd><kbd class="key key--wide">Shift</kbd></dd></div>
+            <div class="controls__item"><dt>Ground, or plunge from a jump</dt><dd><kbd class="key">L</kbd></dd></div>
+            <div class="controls__item"><dt>Phial</dt><dd><kbd class="key">E</kbd></dd></div>
+            <div class="controls__item"><dt>Cast, or hold for the ray</dt><dd><kbd class="key">I</kbd></dd></div>
+            <div class="controls__item"><dt>Sound</dt><dd><kbd class="key">M</kbd></dd></div>
+            <div class="controls__item"><dt>Execute</dt><dd><kbd class="key">F</kbd></dd></div>
+          </dl>
+          <p class="controls__alt">Arrows, Z X C, V and Q do the same. Gamepads work too.</p>
+
+          <div class="overlay__actions">
+            <button id="btn-resume" class="button button--primary" type="button">Resume <kbd class="key key--wide">Esc</kbd></button>
+            <button id="btn-restart" class="button" type="button">Start over <kbd class="key">R</kbd></button>
+            <button id="btn-quit" class="button" type="button">Title</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="end" class="overlay overlay--end" hidden>
+        <dl id="end-stats" class="stats"></dl>
+        <div class="overlay__actions">
+          <button id="btn-next" class="button button--primary" type="button" hidden>
+            <span id="next-label">Next duel</span> <kbd class="key key--wide">Enter</kbd>
+          </button>
+          <button id="btn-again" class="button button--primary" type="button">Duel again <kbd id="again-key" class="key key--wide">Enter</kbd></button>
+          <button id="btn-title" class="button" type="button">Title</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
