@@ -1,0 +1,3 @@
+wanderer/, storm/ — "Free Wizard Sprite Sheets Pixel Art" by Craftpix (https://craftpix.net/freebies/).
+Licence: https://craftpix.net/file-licenses/ — free for personal and commercial projects; the files themselves are
+not to be resold or redistributed on their own. Renamed only: Idle, Run, Attack_1, Attack_2, Hurt, Dead.

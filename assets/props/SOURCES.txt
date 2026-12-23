@@ -1,0 +1,19 @@
+Painted props and floor of the dungeon, scaled down from the originals:
+
+ground.png - Lords Of Pain, Old School Isometric Assets (DEMO), environment/ground_stone1.png
+  by Trevor Pupkin (https://trevor-pupkin.itch.io/). Free and commercial use; may be modified; not to be
+  redistributed or resold on its own.
+
+chest.png, gravestone.png, urns.png, statue.png, bones.png, candelabra.png, log.png, door.png
+  - Crypt & Dungeon Free Sampler by TEG_TEAM (teg-team.itch.io). Personal and commercial use; may be edited;
+  not to be resold or redistributed on their own. Credit appreciated: "Crypt props by TEG_TEAM".
+  The author states these props were made with generative AI tools and then cleaned up by hand.
+
+altar.png (Altar_Wide), candles.png (Candles_4), circle.png (Ritual_Circle), tapestry.png (Tapestry),
+book.png (Book), cloth.png (Altar_Cloth_Long), candles1.png (Candles_1), candles2.png (Candles_2),
+skullcandle.png (Skull_w_Candle), sigil.png (Wall_Symbol_Large)
+  - Dark Ritual Assets by SinaScribblecraft.
+
+waterfall.png (effects/ambient/waterfall), geyser.png (effects/water/water-geyser), ripple.png (effects/water/ripple),
+flamejet.png (effects/fire/fire-pillar)
+  - PVFX Foundry thirteen sprite sheets, "lit" grid sheets, unchanged. CC0 1.0 (public domain dedication).
